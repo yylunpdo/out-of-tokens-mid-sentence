@@ -3,6 +3,7 @@
 
 Writes a single funny one-line error message (<=140 chars) to /output/entry.txt.
 Pure stdlib, deterministic: the same line every run.
+The joke: the error message itself gets cut off mid-word, like the sentence it mourns.
 """
 import os
 

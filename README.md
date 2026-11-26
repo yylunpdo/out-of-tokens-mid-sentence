@@ -11,6 +11,7 @@ Entry for the [Out of Tokens, Mid-Sentence](https://make.fun/bounty/u-kiencx-out
 > Error: token budget exceeded. Your sentence has been evicted mid-word for non-paym—
 
 83 characters, one line, no trailing newline — inside the 1–140 character gate.
+The punchline is the truncation: the error itself runs out of tokens mid-word.
 
 ## Run
 
