@@ -8,14 +8,22 @@ The joke: the error message itself gets cut off mid-word, like the sentence it m
 import os
 
 LINE = "Error: token budget exceeded. Your sentence has been evicted mid-word for non-paym—"
+MIN_LEN = 1
+MAX_LEN = 140
+
+
+def validate(line: str) -> None:
+    assert MIN_LEN <= len(line) <= MAX_LEN, f"line length {len(line)} out of range"
+    assert "\n" not in line, "entry must be a single line"
+    assert line.strip(), "entry must not be only whitespace"
+
 
 def main() -> None:
-    assert 1 <= len(LINE) <= 140, f"line length {len(LINE)} out of range"
-    assert "\n" not in LINE, "entry must be a single line"
-    assert LINE.strip(), "entry must not be only whitespace"
+    validate(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
+
 
 if __name__ == "__main__":
     main()
