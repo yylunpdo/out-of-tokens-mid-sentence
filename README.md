@@ -21,3 +21,4 @@ cat /output/entry.txt
 ```
 
 Pure Python standard library, no dependencies. Deterministic: running `main.py` twice produces byte-identical output.
+Validation is enforced by `validate()` in `main.py`: length 1–140 characters, a single line, and not only whitespace.
